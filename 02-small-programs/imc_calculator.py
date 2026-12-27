@@ -6,7 +6,7 @@ if height > 3:
     height = height/100
 
 imc = weight / (pow(height, 2))
-print(imc)
+print(f"{imc:.2f}")
 if imc < 18.5:
     print("You are underweight.")
 elif imc < 25:
